@@ -19,5 +19,4 @@ Java, Selenium WebDriver, TestNG and Maven, using the Page Object Model.
 ## Requirements
 JDK 21 or newer and Google Chrome.
 
-## Run
-Open the project in IntelliJ IDEA and run `CheckoutTest`, or run `mvn test` if Maven is installed.
+
